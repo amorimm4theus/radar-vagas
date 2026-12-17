@@ -9,17 +9,17 @@
   },
   "dependencies": {
     "@fastify/cors": "^11.0.0",
-    "@fastify/static": "^9.0.0",
+    "@fastify/static": "^11.0.0",
+    "@radar/agent": "workspace:*",
+    "@radar/browser-bridge": "workspace:*",
     "@radar/contracts": "workspace:*",
     "@radar/core": "workspace:*",
     "@radar/domain": "workspace:*",
+    "@radar/sources": "workspace:*",
     "@radar/storage-sql": "workspace:*",
     "fastify": "^5.0.0",
     "pino": "^10.0.0",
-    "zod": "^4.0.0",
-    "@radar/sources": "workspace:*",
-    "@radar/agent": "workspace:*",
-    "@radar/browser-bridge": "workspace:*"
+    "zod": "^4.0.0"
   },
   "devDependencies": {
     "tsx": "^4.23.16"
