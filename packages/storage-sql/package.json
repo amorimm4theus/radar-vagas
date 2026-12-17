@@ -1,0 +1,24 @@
+{
+  "name": "@radar/storage-sql",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@radar/contracts": "workspace:*",
+    "@radar/core": "workspace:*",
+    "better-sqlite3": "^12.0.0",
+    "kysely": "0.29.8",
+    "mysql2": "3.26.0",
+    "pg": "8.23.1"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/pg": "8.23.1",
+    "tsx": "^4.23.16"
+  },
+  "scripts": {
+    "db": "tsx scripts/db.ts"
+  }
+}

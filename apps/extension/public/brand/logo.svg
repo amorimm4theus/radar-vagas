@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="262 340 730 605" width="730" height="605"><title>Radar de Vagas</title>
+  <!-- Monograma Matheus Amorim (brandbook 19/10/2026). Versão para fundo escuro. -->
+  <g fill="#F7F8F5" stroke="#F7F8F5" stroke-width="10" stroke-linejoin="round">
+    <path d="M274 352 H333 L740 644 L640 721 L410 563 Q396 556 388 568 V853 L274 929 Z"/>
+    <path d="M916 352 H979 V931 L862 851 V580 Q858 566 846 573 L782 613 L670 524 Z"/>
+  </g>
+  <path d="M434 648 L578 748 L434 851 V782 L480 748 L434 716 Z" fill="#00C9AE" stroke="#00C9AE" stroke-width="8" stroke-linejoin="round"/>
+</svg>

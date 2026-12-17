@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacidade — Radar de Vagas</title>
+<meta name="description" content="Como o Radar de Vagas trata seus dados: tudo fica no seu computador, sem telemetria.">
+<style>
+  :root {
+    --bg: #121722; --surface: #1a2130; --border: #2a3242; --text: #f7f8f5;
+    --muted: #a9b1be; --teal: #00c9ae; --cyan: #5fe3cf; --lavender: #c3ccd8; --peach: #f0c9a0;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--bg); }
+  body {
+    margin: 0; color: var(--text); background: var(--bg); line-height: 1.65;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 20px 80px; }
+  .kicker { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--teal); font-size: 14px; }
+  h1 { font-size: 2.2rem; line-height: 1.2; margin: 8px 0 12px; }
+  h2 { font-size: 1.3rem; margin: 40px 0 8px; color: var(--cyan); }
+  p, li { color: var(--lavender); }
+  .lead { color: var(--muted); font-size: 1.1rem; }
+  section { border-top: 1px solid var(--border); margin-top: 32px; }
+  a { color: var(--teal); }
+  a:hover { color: var(--cyan); }
+  code { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: 1px 6px; font-size: .9em; color: var(--peach); }
+  .box { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 20px; margin: 16px 0; }
+  table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--border); font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--border); color: var(--lavender); }
+  th { color: var(--text); }
+  td:first-child { white-space: nowrap; }
+  footer { margin-top: 48px; color: var(--muted); font-size: .9rem; }
+  a:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="kicker">&gt; radar-de-vagas_</div>
+  <h1>Política de privacidade</h1>
+  <p class="lead">O Radar de Vagas roda no seu computador. Seus dados ficam com você: nós não temos servidor, conta nem painel de métricas.</p>
+  <p>Última atualização: dezembro de 2026.</p>
+
+  <section>
+    <h2>1. Tudo fica no seu computador</h2>
+    <p>O Radar é um servidor local que escuta apenas em <code>127.0.0.1</code>, junto com um portal web e uma extensão de navegador. Vagas, status, anotações, perfil, notas por site e histórico do agente ficam num banco SQLite no seu disco (por padrão em <code>~/.local/share/radar-vagas/radar.db</code>). Nada disso é enviado para servidores do Radar, porque eles não existem.</p>
+  </section>
+
+  <section>
+    <h2>2. O que vai para o provedor de LLM que você escolher</h2>
+    <p>O modo IA é opcional e só funciona se você configurar um provedor de modelo de linguagem (<code>LLM_BASE_URL</code>, no seu <code>.env</code>). Sem isso, nada sai da sua máquina. Quando você usa o modo IA, o Radar envia ao provedor que você escolheu:</p>
+    <ul>
+      <li>o texto e os resumos (snapshots) das páginas que o agente está lendo naquela tarefa;</li>
+      <li>descrições de vagas, para extração e análise;</li>
+      <li>a tarefa que você pediu e, se necessário, dados do seu perfil e currículo para preencher formulários.</li>
+    </ul>
+    <p>Esse envio acontece somente enquanto você usa o modo IA. A chave de API fica no seu <code>.env</code> e nunca entra em backups. O tratamento dos dados pelo provedor segue a política dele: se preferir manter tudo local, aponte o Radar para um modelo rodando no seu computador.</p>
+  </section>
+
+  <section>
+    <h2>3. Permissões da extensão e por quê</h2>
+    <p>A extensão só conversa com o servidor local do Radar (<code>127.0.0.1</code>). Ela não esconde que é automação, não resolve CAPTCHA e nunca clica em enviar ou candidatar: ao fim do preenchimento ela destaca o botão e pede para você revisar e enviar.</p>
+    <table>
+      <thead><tr><th>Permissão</th><th>Por quê</th></tr></thead>
+      <tbody>
+        <tr><td><code>scripting</code></td><td>injetar, sob demanda, o leitor que monta o snapshot enxuto da página</td></tr>
+        <tr><td><code>storage</code></td><td>guardar o token de pareamento (<code>local</code>) e o estado da conexão (<code>session</code>)</td></tr>
+        <tr><td><code>alarms</code></td><td>acordar o service worker para reconectar ao servidor local</td></tr>
+        <tr><td><code>tabGroups</code></td><td>agrupar as abas que uma tarefa abre, para você achá-las e fechá-las</td></tr>
+        <tr><td><code>sidePanel</code></td><td>painel lateral com tarefas, perguntas do agente e botão Parar</td></tr>
+        <tr><td><code>debugger</code></td><td>digitação e cliques reais, formulários que ignoram texto simulado e anexo do currículo. É anexado apenas durante cada ação e solto logo depois; o Chrome mostra a faixa "começou a depurar este navegador" enquanto isso</td></tr>
+        <tr><td>Acesso a todos os sites</td><td>você escolhe quais vagas abrir; não sabemos de antemão os domínios dos sites de emprego. A extensão só age na aba da tarefa em andamento</td></tr>
+      </tbody>
+    </table>
+    <p>O token de pareamento é gerado pelo servidor na primeira execução e colado por você no painel lateral. O servidor só aceita conexões de extensões que apresentem esse token.</p>
+  </section>
+
+  <section>
+    <h2>4. Sem telemetria</h2>
+    <p>O Radar não coleta métricas de uso, não usa analytics, não envia relatórios de erro e não faz chamadas de rede para nós. Esta página também não carrega fontes, scripts ou rastreadores externos. As únicas conexões de saída são as que você pediu: as fontes de vagas que você coleta, os sites que o agente abre e o provedor de LLM que você configurou.</p>
+  </section>
+
+  <section>
+    <h2>5. Exportar e apagar seus dados</h2>
+    <ul>
+      <li><strong>Exportar:</strong> no portal, página <em>Dados</em>, botão "Baixar backup" (ou <code>GET /api/backup</code>). O arquivo JSON inclui vagas, perfil, notas por site e histórico do agente. Não inclui logs, tokens nem chaves.</li>
+      <li><strong>Restaurar:</strong> na mesma página, escolha o arquivo e confira as contagens antes de aplicar.</li>
+      <li><strong>Apagar:</strong> feche o Radar e apague o banco (<code>~/.local/share/radar-vagas/</code>, ou o caminho de <code>RADAR_DB</code>). Para remover o token de pareamento, apague também <code>extension-token.txt</code> na mesma pasta e remova a extensão em <code>chrome://extensions</code>.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>6. Seus direitos (LGPD)</h2>
+    <p>Como os dados ficam no seu equipamento, você é quem controla o tratamento. Pela Lei Geral de Proteção de Dados (Lei 13.709/2018) você tem direito a confirmação do tratamento, acesso, correção, anonimização, portabilidade, eliminação, informação sobre compartilhamento e revogação do consentimento. No Radar, acesso e portabilidade são o backup em JSON; correção é editar no portal; eliminação é apagar o banco, como descrito acima. Para dados que você tenha enviado a um provedor de LLM, exerça seus direitos diretamente com ele.</p>
+  </section>
+
+  <section>
+    <h2>7. Contato</h2>
+    <p>Dúvidas sobre esta política: <a href="mailto:contato@amorim-co.de">contato@amorim-co.de</a>.</p>
+    <p>Mudanças nesta política serão publicadas aqui, com a data de atualização no topo.</p>
+  </section>
+
+  <footer>Radar de Vagas &middot; feito por amorim-co.de</footer>
+</main>
+</body>
+</html>

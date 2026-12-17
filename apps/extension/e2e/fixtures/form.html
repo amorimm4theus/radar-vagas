@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head><meta charset="utf-8" /><title>Candidatura de teste</title></head>
+  <body>
+    <main>
+      <h1>Desenvolvedor PHP</h1>
+      <form onsubmit="return false">
+        <label for="nome">Nome completo</label>
+        <input id="nome" name="nome" required />
+        <label for="nivel">Nível</label>
+        <select id="nivel"><option>Júnior</option><option>Pleno</option></select>
+        <label for="pretensao">Pretensão</label>
+        <input id="pretensao" name="pretensao" />
+        <label for="cv">Currículo</label>
+        <input id="cv" name="cv" type="file" />
+        <button id="mais" type="button">Mais detalhes</button>
+        <button id="enviar" type="submit">Enviar candidatura</button>
+      </form>
+    </main>
+      <script>
+      window.trusted = [];
+      window.clicks = [];
+      document.getElementById("mais").addEventListener("click", (e) => window.clicks.push({ id: e.target.id, trusted: e.isTrusted }));
+      document.getElementById("nome").addEventListener("input", (e) => window.trusted.push(e.isTrusted));
+    </script>
+  </body>
+</html>

@@ -1,0 +1,66 @@
+{
+  "jobs": [
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8955474002",
+      "data_compliance": [],
+      "internal_job_id": 6589393002,
+      "location": {
+        "name": "Remote, United Kingdom"
+      },
+      "metadata": [],
+      "id": 8955474002,
+      "updated_at": "2026-12-14T05:55:51-05:00",
+      "requisition_id": "7468",
+      "title": "Associate Backend Engineer",
+      "company_name": "GitLab",
+      "first_published": "2026-12-08T19:03:42-05:00",
+      "language": "en",
+      "application_deadline": null,
+      "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more s",
+      "departments": [],
+      "offices": [
+        {
+          "id": 4040908002,
+          "name": "United Kingdom",
+          "location": null,
+          "child_ids": [],
+          "parent_id": 4019553002
+        }
+      ],
+      "ai_disclaimer": null,
+      "include_ai_disclaimer": null,
+      "ai_opt_out_request_url": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8962191002",
+      "data_compliance": [],
+      "internal_job_id": 6592243002,
+      "location": {
+        "name": "Remote, United Kingdom"
+      },
+      "metadata": [],
+      "id": 8962191002,
+      "updated_at": "2026-12-01T04:33:59-05:00",
+      "requisition_id": "7489",
+      "title": "Backend Engineer (Go), Primitives: Workflow Engine",
+      "company_name": "GitLab",
+      "first_published": "2026-12-01T04:32:27-05:00",
+      "language": "en",
+      "application_deadline": null,
+      "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more s",
+      "departments": [],
+      "offices": [
+        {
+          "id": 4040908002,
+          "name": "United Kingdom",
+          "location": null,
+          "child_ids": [],
+          "parent_id": 4019553002
+        }
+      ],
+      "ai_disclaimer": null,
+      "include_ai_disclaimer": null,
+      "ai_opt_out_request_url": null
+    }
+  ]
+}

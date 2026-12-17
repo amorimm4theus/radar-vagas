@@ -1,0 +1,27 @@
+{
+  "name": "@radar/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/main.ts",
+    "start": "tsx src/main.ts"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.0.0",
+    "@fastify/static": "^9.0.0",
+    "@radar/contracts": "workspace:*",
+    "@radar/core": "workspace:*",
+    "@radar/domain": "workspace:*",
+    "@radar/storage-sql": "workspace:*",
+    "fastify": "^5.0.0",
+    "pino": "^10.0.0",
+    "zod": "^4.0.0",
+    "@radar/sources": "workspace:*",
+    "@radar/agent": "workspace:*",
+    "@radar/browser-bridge": "workspace:*"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.16"
+  }
+}

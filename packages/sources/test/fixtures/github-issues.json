@@ -1,0 +1,131 @@
+[
+  {
+    "number": 12509,
+    "title": "[São Paulo - Híbrido] Forward Deployed Engineer · Python & AI Agents na hsnlabs",
+    "html_url": "https://github.com/backend-br/vagas/issues/12509",
+    "created_at": "2026-12-09T18:59:29Z",
+    "body": "### Sobre a empresa\n\nA hsnlabs é uma empresa de engenharia especializada em adoção e governança de Agentic AI, colocando agentes em produção sobre ERPs e bancos corporativos desde 2023.\n\n### Site da empresa\n\nhttps://hsnlabs.ai\n\n### Descrição da vaga\n\nBuscamos **Forward Deployed Engineer** para atuar",
+    "labels": [
+      {
+        "name": "PJ"
+      },
+      {
+        "name": "Pleno"
+      },
+      {
+        "name": "Python"
+      },
+      {
+        "name": "AWS"
+      },
+      {
+        "name": "Testes automatizados"
+      },
+      {
+        "name": "PostgreSQL"
+      }
+    ]
+  },
+  {
+    "number": 12508,
+    "title": "[Remoto] Estágio em Engenharia de IA · Python na hsnlabs",
+    "html_url": "https://github.com/backend-br/vagas/issues/12508",
+    "created_at": "2026-12-09T18:59:28Z",
+    "body": "### Sobre a empresa\n\nA hsnlabs é uma empresa de engenharia especializada em adoção e governança de Agentic AI, focada em colocar agentes autônomos em produção sobre ERPs legados, APIs internas e bancos corporativos.\n\n### Site da empresa\n\nhttps://hsnlabs.ai\n\n### Descrição da vaga\n\nBuscamos **Estagiár",
+    "labels": [
+      {
+        "name": "Estagiário"
+      },
+      {
+        "name": "Python"
+      },
+      {
+        "name": "Remoto"
+      },
+      {
+        "name": "Testes automatizados"
+      },
+      {
+        "name": "SQL"
+      },
+      {
+        "name": "Git"
+      }
+    ]
+  },
+  {
+    "number": 12507,
+    "title": "[Recife - Híbrido] AI Engineer Jr. · Python & AI Agents na hsnlabs",
+    "html_url": "https://github.com/backend-br/vagas/issues/12507",
+    "created_at": "2026-12-09T18:59:26Z",
+    "body": "### Sobre a empresa\n\nA hsnlabs é uma empresa de engenharia especializada em adoção e governança de Agentic AI, focada em colocar agentes autônomos em produção sobre ERPs legados, APIs internas e bancos corporativos. Nossa engenharia já impactou mais de 100 mil colaboradores corporativos e superou 1 ",
+    "labels": [
+      {
+        "name": "PJ"
+      },
+      {
+        "name": "Júnior"
+      },
+      {
+        "name": "Python"
+      },
+      {
+        "name": "Testes automatizados"
+      },
+      {
+        "name": "PostgreSQL"
+      },
+      {
+        "name": "SQL"
+      }
+    ]
+  },
+  {
+    "number": 12506,
+    "title": "[Remote] Senior Backend Engineer (Kotlin): Real-Time Market Data, AI-Native - Scanz",
+    "html_url": "https://github.com/backend-br/vagas/issues/12506",
+    "created_at": "2026-12-08T14:43:41Z",
+    "body": "### About the company\n\nScanz is a real-time stock scanner and trader analytics platform for active traders (day traders). Founded in 2004, it is used by 40,000+ traders to identify, plan and make their trades. We are a small, fully remote team across North America, South America, Europe and Australi",
+    "labels": [
+      {
+        "name": "Sênior"
+      },
+      {
+        "name": "Java"
+      },
+      {
+        "name": "Remoto"
+      },
+      {
+        "name": "AWS"
+      },
+      {
+        "name": "MongoDB"
+      },
+      {
+        "name": "PostgreSQL"
+      }
+    ]
+  },
+  {
+    "number": 12505,
+    "title": "[Remoto] CTO / Head de Tecnologia - Cofundador via Equity na Belluarah",
+    "html_url": "https://github.com/backend-br/vagas/issues/12505",
+    "created_at": "2026-12-04T02:55:46Z",
+    "body": "### Sobre a empresa\n\nA Belluarah Tecnologia e Serviços é uma fintech brasileira especializada em Pix parcelado sem cartão de crédito. Estamos estruturando nossa plataforma financeira, com soluções digitais para consumidores e lojistas, e buscamos uma liderança técnica para contribuir com a construçã",
+    "labels": [
+      {
+        "name": "PJ"
+      },
+      {
+        "name": "Remoto"
+      },
+      {
+        "name": "Especialista"
+      },
+      {
+        "name": "verificada"
+      }
+    ]
+  }
+]

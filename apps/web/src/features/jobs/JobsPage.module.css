@@ -1,0 +1,42 @@
+.layout {
+  display: flex;
+  gap: var(--mantine-spacing-lg);
+  align-items: flex-start;
+}
+
+.sidebar {
+  flex: 0 0 288px;
+  position: sticky;
+  top: calc(var(--app-shell-header-height, 60px) + var(--mantine-spacing-md));
+  max-height: calc(100vh - 100px);
+  overflow-y: auto;
+}
+
+.results {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.pad {
+  padding: var(--mantine-spacing-md);
+}
+
+.footer {
+  border-top: 1px solid var(--mantine-color-gray-2);
+}
+
+@media (max-width: 62em) {
+  .layout {
+    flex-direction: column;
+  }
+  .sidebar {
+    position: static;
+    flex: none;
+    width: 100%;
+    max-height: none;
+  }
+  .results {
+    width: 100%;
+  }
+}

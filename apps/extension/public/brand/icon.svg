@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" width="72" height="72"><title>Radar</title>
+  <!-- Favicon: a variação "avatar principal" do brandbook (monograma claro
+       sobre o grafite). Mesmos traçados de components/Logo.tsx, no recorte
+       quadrado, com cores fixas porque o favicon não lê as variáveis CSS. -->
+  <rect width="72" height="72" rx="16" fill="#121722" />
+  <svg x="8" y="8" width="56" height="56" viewBox="246 262 760 760"><title>Radar</title>
+    <g fill="#F7F8F5" stroke="#F7F8F5" stroke-width="10" stroke-linejoin="round">
+      <path d="M274 352 H333 L740 644 L640 721 L410 563 Q396 556 388 568 V853 L274 929 Z" />
+      <path d="M916 352 H979 V931 L862 851 V580 Q858 566 846 573 L782 613 L670 524 Z" />
+    </g>
+    <path d="M434 648 L578 748 L434 851 V782 L480 748 L434 716 Z" fill="#00C9AE" stroke="#00C9AE" stroke-width="8" stroke-linejoin="round" />
+  </svg>
+</svg>

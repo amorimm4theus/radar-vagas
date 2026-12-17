@@ -1,0 +1,15 @@
+node_modules
+dist
+.output
+.wxt
+*.db
+*.db-*
+.env
+.env.*
+!.env.example
+coverage
+playwright-report
+test-results
+/data/
+apps/server/data/
+.output-advanced

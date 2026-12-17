@@ -1,0 +1,51 @@
+{
+  "offset": 0,
+  "limit": 20,
+  "totalCount": 2,
+  "jobs": [
+    {
+      "title": "Senior Back-end Developer",
+      "excerpt": "Lemon. io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest.",
+      "companyName": "lemon.io",
+      "companySlug": "lemon-io",
+      "companyLogo": "https://cdn-images.himalayas.app/7q73pk07sy2xiwd47drvhwevk93r",
+      "employmentType": "Full Time",
+      "minSalary": null,
+      "maxSalary": null,
+      "salaryPeriod": "annual",
+      "seniority": ["Senior"],
+      "currency": "USD",
+      "locationRestrictions": ["Australia", "Austria", "Belgium"],
+      "timezoneRestrictions": [],
+      "categories": ["Fintech-Backend-Developer", "Backend-Engineering"],
+      "parentCategories": ["Developer"],
+      "description": "<p>Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us.</p><p>Currently, we have a few open positions from our client. AI Native Cloud, an end-to-end platform for the full generative AI lifecycle, combining the faste",
+      "pubDate": 1795719509,
+      "expiryDate": 1797702880,
+      "applicationLink": "https://himalayas.app/companies/lemon-io/jobs/senior-back-end-develope?utm_source=api",
+      "guid": "https://himalayas.app/companies/lemon-io/jobs/senior-back-end-develope"
+    },
+    {
+      "title": "Senior PHP Developer",
+      "excerpt": "Our client is a stable IT service and product development company, serving reputable clients across Europe and developing innovative projects on the long-term run.",
+      "companyName": "IESF AG",
+      "companySlug": "iesf-ag",
+      "companyLogo": "",
+      "employmentType": "Full Time",
+      "minSalary": null,
+      "maxSalary": null,
+      "salaryPeriod": "annual",
+      "seniority": ["Senior"],
+      "currency": null,
+      "locationRestrictions": ["Bulgaria"],
+      "timezoneRestrictions": [],
+      "categories": ["PHP-Development", "Backend-Development"],
+      "parentCategories": ["Developer"],
+      "description": "<p>Our client is a stable IT service and product development company, serving reputable clients across Europe and developing innovative projects on the long-term run.</p><p>As the team is growing, we are looking for an experienced <strong>Senior PHP Developer</strong> (fully remote role).</p><h3>Tasks</h3><h3>About the Role:</h3><p>You will be responsible for maintaining a legacy API built with Ca",
+      "pubDate": 1795108073,
+      "expiryDate": 1797921142,
+      "applicationLink": "https://himalayas.app/companies/iesf-ag/jobs/senior-php-developer?utm_source=api",
+      "guid": "https://himalayas.app/companies/iesf-ag/jobs/senior-php-developer"
+    }
+  ]
+}

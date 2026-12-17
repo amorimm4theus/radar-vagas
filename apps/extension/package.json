@@ -1,0 +1,31 @@
+{
+  "name": "@radar/extension",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "build": "wxt build",
+    "typegen": "wxt prepare",
+    "icons": "node scripts/icons.mjs",
+    "e2e": "playwright test -c e2e/playwright.config.ts"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.3.2",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@radar/contracts": "workspace:*",
+    "@radar/core": "workspace:*",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@radar/browser-bridge": "workspace:*",
+    "@types/chrome": "^0.3.10",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@wxt-dev/module-react": "^1.2.2",
+    "jsdom": "^31.3.0",
+    "wxt": "^0.21.5"
+  }
+}

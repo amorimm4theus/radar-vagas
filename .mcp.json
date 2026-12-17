@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "radar-vagas": {
+      "command": "pnpm",
+      "args": ["--silent", "--filter", "@radar/mcp", "start"]
+    }
+  }
+}

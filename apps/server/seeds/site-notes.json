@@ -1,0 +1,37 @@
+{
+  "gupy.io": [
+    "Candidatura tem etapas: currículo/perfil → perguntas da empresa → testes (fit cultural, lógica). Botões 'Continuar'/'Avançar' entre etapas.",
+    "Após 'Candidatar-se' a Gupy pode passar por /candidates/auth e, se logado, redireciona sozinha em ~5s: espere e leia de novo antes de pedir login.",
+    "Perguntas da empresa podem pedir CPF, RG ou data de nascimento: pare e use ask_user, nunca invente.",
+    "Pretensão salarial costuma ser campo numérico em reais (ex.: 9000).",
+    "Testes de fit cultural/personalidade são do candidato: não responda, avise o usuário."
+  ],
+  "inhire.app": [
+    "Nome, e-mail e LinkedIn aceitam preenchimento direto; telefone: clicar no campo e digitar só os dígitos.",
+    "País e cidade são listas: digite o nome e clique na opção que aparecer.",
+    "Pretensão salarial com máscara em REAIS: digite 9000 (não 900000).",
+    "Sem CPF o formulário não envia: preencha o resto e peça o CPF ao usuário.",
+    "Depois do envio aparece questionário estilo Typeform, uma pergunta por tela."
+  ],
+  "solides.com.br": [
+    "Exige Profiler (teste comportamental) antes da primeira candidatura: é do usuário.",
+    "Campo de pretensão com máscara em CENTAVOS: para R$ 9.000,00 digite 900000.",
+    "Fluxo: aba Outras informações → Salvar e revisar → Habilidades para a vaga (rádios eliminatórios) → Avançar → Salvar e continuar.",
+    "A pretensão fica salva no perfil, não por vaga: confira antes de cada envio.",
+    "Rádios de habilidade só registram com clique real; confira o estado após cada clique."
+  ],
+  "catho.com.br": [
+    "Botão 'Quero me candidatar'; o envio do CV cria o perfil.",
+    "Recusar ofertas pagas ('Pular na frente', 'Destaque').",
+    "Muitas vagas pedem CPF no questionário: pare e peça ao usuário."
+  ],
+  "linkedin.com": [
+    "Somente leitura assistida: não automatize candidaturas nem navegação em massa (termos do LinkedIn).",
+    "Campos numéricos de experiência aceitam só dígitos (ex.: 3, não '3 anos').",
+    "Busca nova ignora o parâmetro location da URL: use o filtro Localidade da página."
+  ],
+  "trampos.co": [
+    "Só permite candidatura com perfil completo (wizard 'Próximo passo' até 'Finalizar o Cadastro').",
+    "A caixa de localização do Google Maps do site pode falhar: feche e siga."
+  ]
+}
