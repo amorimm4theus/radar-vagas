@@ -1,6 +1,7 @@
 # Radar de Vagas
 
 **English summary**
+
 1. Local-first assistant that makes a repetitive job search less tedious.
 2. Collects jobs from public ATS/job boards and scores fit against your profile.
 3. An AI agent (any OpenAI-compatible API) fills application forms in your own Chrome.
@@ -8,7 +9,6 @@
 5. TypeScript monorepo: Fastify + zod, React/Mantine, WXT (MV3) extension, MCP server, Kysely/SQLite.
 
 > Guia completo: [docs/GUIA-COMPLETO.md](docs/GUIA-COMPLETO.md) · Arquitetura: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
-
 
 ## O problema
 
